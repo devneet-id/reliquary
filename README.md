@@ -6,6 +6,8 @@ A reliquary keeps no relic — it only remembers where each one rests, and the s
 
 Reliquary is the **Federated Relic Registry** for [Rune](https://github.com/devneet-id/rune).
 
+> **Lore:** the [reliquary realm](https://github.com/devneet-id/lore/tree/main/realms/reliquary) for users · [LAWS.md](https://github.com/devneet-id/lore/blob/main/LAWS.md) for members. The issues of Reliquary and its relics live in [devneet-id/reliquary](https://github.com/devneet-id/reliquary/issues).
+
 A **relic** (`.rune`) is a sealed snapshot of a runite — its code, its echoes and its shards in a single file — much like a Docker image: take it anywhere, and it comes back to life as it was sealed.
 
 Like Docker Hub, a reliquary records where relics rest and the seal (sha256) of each version. Unlike Docker Hub, there is **no central registry**: the repo *is* the registry — its own `relic.json` and `nexus.json`. Reliquaries are **federated by fork** — fork a reliquary and you have a registry of your own, still linked to the one you forked. Others fork yours, and so on: one nexus leads to the next.
